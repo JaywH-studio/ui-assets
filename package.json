@@ -1,15 +1,17 @@
 {
   "name": "ui-assets",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Reusable UI animation pieces (MBBB: Multiple Buttons Bubble Bounce). One file each, no dependencies.",
   "license": "UNLICENSED",
   "repository": "github:JaywH-studio/ui-assets",
   "files": [
     "mbbb-pill-circle/*.js",
-    "mbbb-pills-cards/*.js"
+    "mbbb-pills-cards/*.js",
+    "mbbb-nav/*.js"
   ],
   "exports": {
     "./pills-cards": "./mbbb-pills-cards/mbbb-pills-cards.js",
-    "./pill-circle": "./mbbb-pill-circle/mbbb-pill-circle.js"
+    "./pill-circle": "./mbbb-pill-circle/mbbb-pill-circle.js",
+    "./nav": "./mbbb-nav/mbbb-nav.js"
   }
 }

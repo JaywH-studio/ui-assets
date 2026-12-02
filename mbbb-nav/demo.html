@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MBBB nav</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #000; overflow: hidden; }
+  .bar { position: fixed; left: 16px; right: 16px; bottom: calc(24px + env(safe-area-inset-bottom)); max-width: 480px; margin: 0 auto; }
+  .replay { position: fixed; left: 16px; top: calc(16px + env(safe-area-inset-top)); width: 36px; height: 36px; border-radius: 50%; border: 0; background: #2a2a2d; color: #f5f5f7; display: grid; place-items: center; cursor: pointer; }
+  .replay svg { width: 15px; height: 15px; }
+</style>
+</head>
+<body>
+  <button class="replay" type="button" aria-label="Replay" onclick="document.querySelector('[data-mbbb-nav]')._mbbb.enter()">
+    <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.6 7a4.6 4.6 0 1 0 1.4-3.3"/><path d="M2.2 1.6v3h3"/></svg>
+  </button>
+
+  <nav class="bar" data-mbbb-nav>
+    <a data-label="Home" data-icon="home" data-active></a>
+    <a data-label="Search" data-icon="search"></a>
+    <a data-label="Sleep" data-icon="moon"></a>
+    <a data-label="Stats" data-icon="chart"></a>
+    <a data-label="Profile" data-icon="user"></a>
+  </nav>
+
+  <script src="mbbb-nav.js"></script>
+</body>
+</html>
