@@ -3,9 +3,11 @@
 Part of **MBBB (Multiple Buttons Bubble Bounce)**. A bottom navigation bar of separate pills.
 
 - **Intro (about 1.4 s):** a ball shoots up from below, stretches out from the center into one long pill on the way down, eases apart into the pills and settles with a soft bounce. Icons and labels fade in together.
-- **Tap:** the pill becomes the active one (lighter, full-brightness icon) with a soft press bounce.
+- **Tap:** the highlight stretches over to the tapped pill and bounces into place, with a soft press bounce on the pill.
 
-One file, no dependencies. Works with any number of pills (5 shown). Open `demo.html` to see it.
+- **Pages (optional):** give a pill a page and tapping it grows the pill into a full-screen page with a soft bounce. Switch tabs and the pages push each other: the old one sinks back into its pill while the new one rises out of its own. The text softly fades in.
+
+One file, no dependencies. Works with any number of pills (5 shown). Open `demo.html` for the bar on its own and `demo-pages.html` for the bar with pages.
 
 ## Plug it in (no JavaScript)
 
@@ -36,13 +38,51 @@ That's it. Every `data-mbbb-nav` element on the page sets itself up. Place and s
 
 | Attribute | Default | What it does |
 | --- | --- | --- |
-| `data-color` | `#2a2a2d` | Pill color |
-| `data-active-color` | `#3d3d42` | Selected pill color |
+| `data-color` | `#3a3a40` | Pill color |
+| `data-active-color` | `#5a5a63` | Selected pill color |
 | `data-text-color` | `#f5f5f7` | Icon and label color |
 | `data-height` | `52` | Pill height in px |
 | `data-gap` | `8` | Space between pills in px |
 | `data-labels` | `true` | `false` shows icons only |
 | `data-trigger` | load | `scroll` waits until the bar is on screen, and replays when it comes back into view |
+
+## Add pages
+
+Put a `<template>` inside any pill. Whatever is in it becomes that pill's full-screen page:
+
+```html
+<nav data-mbbb-nav style="position:fixed;left:16px;right:16px;bottom:24px">
+  <div data-label="Home" data-icon="home" data-active>
+    <template><h1>Home</h1><p>Your home page content…</p></template>
+  </div>
+  <div data-label="Sleep" data-icon="moon">
+    <template><h1>Sleep</h1><p>…</p></template>
+  </div>
+  <!-- a pill without a template stays a plain nav link -->
+  <a data-label="Profile" data-icon="user" href="/profile"></a>
+</nav>
+<script src="https://cdn.jsdelivr.net/gh/JaywH-studio/ui-assets@main/mbbb-nav/mbbb-nav.js"></script>
+```
+
+How the pages behave:
+
+- **Load and refresh:** the pills shoot up and the current page rises in with them. A refresh comes back to the tab you were on.
+- **Tap another pill:** the old page sinks into its pill while the new page rises out of its own, sharing the screen as they pass. The highlight slides along the pills at the same time.
+- **Close:** tap the same pill again, tap ×, swipe down from the top of the page, or press Esc.
+- **Swipe sideways or use the ← → keys** to go to the next or previous tab.
+
+Pages scroll. `h1`, `h2` and `p` are styled for you, and anything else you put in is fine too.
+
+**Extra options on the nav (all optional)**
+
+| Attribute | Default | What it does |
+| --- | --- | --- |
+| `data-page-color` | `#141416` | Page background |
+| `data-start-open` | `true` | `false` starts with no page open |
+| `data-remember` | `true` | `false` always starts on the `data-active` tab after a refresh |
+| `data-z-index` | `900` | Layer for the pages; the bar sits just above it |
+
+In JavaScript, pass `page: '<h1>…</h1>'` on any item (or `pageColor`, `startOpen`, `remember`, `zIndex` as options).
 
 ## Plug it in (JavaScript)
 
@@ -86,7 +126,7 @@ export default function BottomNav({ items, active = 0, onChange }) {
 
 ## API
 
-`nav.enter()` replay the intro · `nav.select(i)` select pill i · `nav.reset()` hide it · `nav.destroy()` · `MBBBNav.init()` set up any `data-mbbb-nav` added after page load
+`nav.enter()` replay the intro · `nav.select(i)` select pill i · `nav.openPage(i)` · `nav.closePage()` · `nav.reset()` hide it · `nav.destroy()` · `MBBBNav.init()` set up any `data-mbbb-nav` added after page load
 
 ## Pinning a version
 

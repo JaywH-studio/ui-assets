@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MBBB nav pages</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #000; overflow: hidden; }
+  .bar { position: fixed; left: 16px; right: 16px; bottom: calc(24px + env(safe-area-inset-bottom)); max-width: 480px; margin: 0 auto; }
+  .replay { position: fixed; z-index: 1000; left: 16px; top: calc(16px + env(safe-area-inset-top)); width: 36px; height: 36px; border-radius: 50%; border: 0; background: #3a3a40; color: #f5f5f7; display: grid; place-items: center; cursor: pointer; }
+  .replay svg { width: 15px; height: 15px; }
+</style>
+</head>
+<body>
+  <button class="replay" type="button" aria-label="Replay" onclick="document.querySelector('[data-mbbb-nav]')._mbbb.enter()">
+    <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.6 7a4.6 4.6 0 1 0 1.4-3.3"/><path d="M2.2 1.6v3h3"/></svg>
+  </button>
+
+  <!-- Each pill's <template> is the page it opens. -->
+  <nav class="bar" data-mbbb-nav>
+    <div data-label="Home" data-icon="home" data-active><template><h1>Home</h1><p>Lantern mornings drift over copper hills while the harbor hums a velvet tune.</p><h2>Maple kites</h2><p>Pebble boats tumble along the tide as saffron leaves spin across the brook. An echo of thunder naps in the canyon while juniper lanterns glow beside the orchard.</p><p>Lantern mornings drift over copper hills while the harbor hums a velvet tune.</p><h2>Silver pebbles</h2><p>Pebble boats tumble along the tide as saffron leaves spin across the brook. An echo of thunder naps in the canyon while juniper lanterns glow beside the orchard.</p><p>Lantern mornings drift over copper hills while the harbor hums a velvet tune.</p><h2>Cobalt tide</h2><p>Pebble boats tumble along the tide as saffron leaves spin across the brook. An echo of thunder naps in the canyon while juniper lanterns glow beside the orchard.</p><p>Lantern mornings drift over copper hills while the harbor hums a velvet tune.</p></template></div>
+    <div data-label="Search" data-icon="search"><template><h1>Search</h1><p>Juniper paths wander past the orchard and a sleepy fox counts amber leaves.</p><h2>Paper comets</h2><p>Pebble boats tumble along the tide as saffron leaves spin across the brook. An echo of thunder naps in the canyon while juniper lanterns glow beside the orchard.</p><p>Juniper paths wander past the orchard and a sleepy fox counts amber leaves.</p><h2>Saffron brook</h2><p>Pebble boats tumble along the tide as saffron leaves spin across the brook. An echo of thunder naps in the canyon while juniper lanterns glow beside the orchard.</p><p>Juniper paths wander past the orchard and a sleepy fox counts amber leaves.</p><h2>Quiet canyon</h2><p>Pebble boats tumble along the tide as saffron leaves spin across the brook. An echo of thunder naps in the canyon while juniper lanterns glow beside the orchard.</p><p>Juniper paths wander past the orchard and a sleepy fox counts amber leaves.</p></template></div>
+    <div data-label="Sleep" data-icon="moon"><template><h1>Sleep</h1><p>Nimbus pillows fold into soft cinnamon light as the lighthouse dims.</p><h2>Moon lanterns</h2><p>Pebble boats tumble along the tide as saffron leaves spin across the brook. An echo of thunder naps in the canyon while juniper lanterns glow beside the orchard.</p><p>Nimbus pillows fold into soft cinnamon light as the lighthouse dims.</p><h2>Hushed meadow</h2><p>Pebble boats tumble along the tide as saffron leaves spin across the brook. An echo of thunder naps in the canyon while juniper lanterns glow beside the orchard.</p><p>Nimbus pillows fold into soft cinnamon light as the lighthouse dims.</p><h2>Starlit attic</h2><p>Pebble boats tumble along the tide as saffron leaves spin across the brook. An echo of thunder naps in the canyon while juniper lanterns glow beside the orchard.</p><p>Nimbus pillows fold into soft cinnamon light as the lighthouse dims.</p></template></div>
+    <div data-label="Stats" data-icon="chart"><template><h1>Stats</h1><p>Marble clouds tally the pebble boats while a clockwork owl keeps time.</p><h2>Copper ledger</h2><p>Pebble boats tumble along the tide as saffron leaves spin across the brook. An echo of thunder naps in the canyon while juniper lanterns glow beside the orchard.</p><p>Marble clouds tally the pebble boats while a clockwork owl keeps time.</p><h2>Tidal charts</h2><p>Pebble boats tumble along the tide as saffron leaves spin across the brook. An echo of thunder naps in the canyon while juniper lanterns glow beside the orchard.</p><p>Marble clouds tally the pebble boats while a clockwork owl keeps time.</p><h2>Velvet numbers</h2><p>Pebble boats tumble along the tide as saffron leaves spin across the brook. An echo of thunder naps in the canyon while juniper lanterns glow beside the orchard.</p><p>Marble clouds tally the pebble boats while a clockwork owl keeps time.</p></template></div>
+    <div data-label="Profile" data-icon="user"><template><h1>Profile</h1><p>Orchard lights glow beside a cobalt door and the canyon echoes your name.</p><h2>Juniper badge</h2><p>Pebble boats tumble along the tide as saffron leaves spin across the brook. An echo of thunder naps in the canyon while juniper lanterns glow beside the orchard.</p><p>Orchard lights glow beside a cobalt door and the canyon echoes your name.</p><h2>Harbor keys</h2><p>Pebble boats tumble along the tide as saffron leaves spin across the brook. An echo of thunder naps in the canyon while juniper lanterns glow beside the orchard.</p><p>Orchard lights glow beside a cobalt door and the canyon echoes your name.</p><h2>Maple notes</h2><p>Pebble boats tumble along the tide as saffron leaves spin across the brook. An echo of thunder naps in the canyon while juniper lanterns glow beside the orchard.</p><p>Orchard lights glow beside a cobalt door and the canyon echoes your name.</p></template></div>
+  </nav>
+
+  <script src="mbbb-nav.js"></script>
+</body>
+</html>

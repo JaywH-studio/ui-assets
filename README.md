@@ -7,7 +7,7 @@ Reusable UI pieces I can plug into any project. Each asset is one file with no d
 | [bubble-button-bounce](bubble-button-bounce/) | A circle shoots up, bounces and settles into a pill-shaped bar (2s) |
 | [mbbb-pill-circle](mbbb-pill-circle/) | MBBB pill+circle: a ball bounces in and splits into a progress-dot pill and a play/pause circle (2s) |
 | [mbbb-pills-cards](mbbb-pills-cards/) | MBBB pills+cards: a row of chips bounces in; each chip opens a card, with a swipeable card carousel |
-| [mbbb-nav](mbbb-nav/) | MBBB nav: a bottom navigation bar; a ball bounces in and eases apart into separate pills |
+| [mbbb-nav](mbbb-nav/) | MBBB nav: a bottom navigation bar; a ball bounces in and eases apart into separate pills. Optional full-screen pages that grow out of the pills |
 
 ## Using an asset from the CDN
 
