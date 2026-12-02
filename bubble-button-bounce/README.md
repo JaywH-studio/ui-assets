@@ -15,7 +15,7 @@ Open `demo.html` to see it.
 ## Use it
 
 ```html
-<script src="https://cdn.jsdelivr.net/gh/JaywH-studio/ui-Assets.@main/bubble-button-bounce/bubble-button-bounce.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/JaywH-studio/ui-assets@main/bubble-button-bounce/bubble-button-bounce.js"></script>
 
 <bubble-button-bounce></bubble-button-bounce>
 ```
