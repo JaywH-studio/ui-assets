@@ -6,6 +6,7 @@ Reusable UI pieces I can plug into any project. Each asset is one file with no d
 | --- | --- |
 | [bubble-button-bounce](bubble-button-bounce/) | A circle shoots up, bounces and settles into a pill-shaped bar (2s) |
 | [mbbb-pill-circle](mbbb-pill-circle/) | MBBB pill+circle: a ball bounces in and splits into a progress-dot pill and a play/pause circle (2s) |
+| [mbbb-pills-cards](mbbb-pills-cards/) | MBBB pills+cards: a row of chips bounces in; each chip opens a card, with a swipeable card carousel |
 
 ## Using an asset from the CDN
 
@@ -14,5 +15,18 @@ Any file in this repo can be loaded straight from jsDelivr, with no copying:
 ```html
 <script src="https://cdn.jsdelivr.net/gh/JaywH-studio/ui-assets@main/bubble-button-bounce/bubble-button-bounce.js"></script>
 ```
+
+## Using an asset with npm (React, Base44, Vite…)
+
+```bash
+npm install github:JaywH-studio/ui-assets
+```
+
+```js
+import MBBBPillsCards from 'ui-assets/pills-cards';
+import MBBBPillCircle from 'ui-assets/pill-circle';
+```
+
+Each asset's folder has its own README with copy-paste setup.
 
 Repo: https://github.com/JaywH-studio/ui-assets
