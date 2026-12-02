@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MBBB pill+circle</title>
+<style>
+html,body{margin:0;height:100%;background:#121212;overflow:hidden}
+body{display:grid;place-items:center}
+#mbbb{width:296px;height:56px}
+</style>
+</head>
+<body>
+<div id="mbbb"></div>
+<script src="mbbb-pill-circle.js"></script>
+<script>
+  const pc = MBBBPillCircle.create(document.getElementById('mbbb'), { count: 7, duration: 5.33 });
+  // tap the background to replay the entrance
+  document.body.addEventListener('click', e => { if (!e.target.closest('.mbc')) pc.enter(); });
+</script>
+</body>
+</html>

@@ -5,6 +5,7 @@ Reusable UI pieces I can plug into any project. Each asset is one file with no d
 | Asset | What it does |
 | --- | --- |
 | [bubble-button-bounce](bubble-button-bounce/) | A circle shoots up, bounces and settles into a pill-shaped bar (2s) |
+| [mbbb-pill-circle](mbbb-pill-circle/) | MBBB pill+circle: a ball bounces in and splits into a progress-dot pill and a play/pause circle (2s) |
 
 ## Using an asset from the CDN
 
