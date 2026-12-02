@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bubble Button Bounce</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #111112; overflow: hidden; }
+  body { display: grid; place-items: center; cursor: pointer; }
+  p { position: fixed; bottom: 16px; width: 100%; text-align: center; margin: 0;
+      font: 13px -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; color: #6e6e73; }
+</style>
+<script src="bubble-button-bounce.js"></script>
+</head>
+<body>
+  <bubble-button-bounce id="bbb" trigger="load"></bubble-button-bounce>
+  <p>Click anywhere to replay</p>
+  <script>
+    document.body.addEventListener('click', () => document.getElementById('bbb').play());
+  </script>
+</body>
+</html>
