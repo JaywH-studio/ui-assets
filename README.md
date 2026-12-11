@@ -31,4 +31,12 @@ import MBBBNav from 'ui-assets/nav';
 
 Each asset's folder has its own README with copy-paste setup.
 
+## Claude skills
+
+| Skill | What it does |
+| --- | --- |
+| [apple-design](skills/apple-design/) | Say "apply the Apple rules" or "make this Apple" and Claude applies Apple's Human Interface Guidelines, Liquid Glass and haptics rules to your project or idea |
+
+To use it in Claude Code, copy `skills/apple-design/` into `~/.claude/skills/` (or your project's `.claude/skills/`). In claude.ai, upload the folder as a skill.
+
 Repo: https://github.com/JaywH-studio/ui-assets
