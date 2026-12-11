@@ -9,6 +9,8 @@ Turn any app, screen, component or idea into something that feels designed by Ap
 
 Built from the full Apple Human Interface Guidelines (Getting Started, Foundations, Patterns), the Liquid Glass developer docs, and 29 WWDC sessions (WWDC19–WWDC26). Details live in `references/`; load only what the task needs.
 
+If the `references/` folder isn't next to this file, fetch each file from `https://raw.githubusercontent.com/JaywH-studio/ui-assets/main/skills/apple-design/references/<file>`.
+
 ## Reference index
 | File | Load when |
 |---|---|
