@@ -63,3 +63,14 @@ Handle: compact/regular size classes (horizontal & vertical), screen sizes, orie
 ## Web translation
 
 Size classes ≈ container queries / breakpoints on available width (not user agent). Safe areas ≈ `env(safe-area-inset-*)` with `viewport-fit=cover`. Dynamic Type ≈ rem-based type that respects browser text size, and layouts that reflow at 200% zoom. Bottom tab bar on mobile, sidebar ≥ ~768px wide, same destinations in both.
+
+
+## Seen in the videos
+- **Before/after (WWDC25 Design foundations):** a 5-tab bar with "Add" in it was cut to 3 tabs (Records, Swaps, Saves); Add moved to a + in the top-right toolbar. Tabs are places, actions are buttons.
+- **Screen anatomy:** navigation control (back) top-left, actions (+, more) top-right as glass items, large plain title with an optional subtitle ("6 Groups • 20 Records", "49 Unread").
+- **Collections:** horizontal shelves with a section header and a one-line description; a featured card ("Today's Pick") at the top.
+- **Shopping-style layout:** full-width primary button ("Add to cart") floats above the tab bar while content scrolls behind; quantity as a small capsule stepper.
+- **iPad:** content keeps full width under a floating top tab bar; in a narrow window the layout collapses to one floating card. Every toolbar command is mirrored in the menu bar, including ones without shortcuts.
+- **iPhone landscape (2027):** the tab bar can become a sidebar. Never use device idiom for layout (iPad and iPhone Mirroring may report `.phone`); use size classes or bounds.
+- **Content backswipe:** the whole content area swipes back, so avoid horizontal gestures that conflict.
+- **Search placement** (WWDC26): bottom glass bar for lists you search often (Mail); a circle at top right when secondary (Stocks); a dedicated tab for discovery (TV); a scoped field under the title for one list (Albums); trailing toolbar field on Mac. While active: field at top, (x) cancel circle, scope control, suggestions with typed text bold and completion gray, tokens for filters.

@@ -179,3 +179,20 @@ The real material is native-only. For web prototypes, keep the *rules* above and
 - Keep glass to nav bars, tab bars, floating buttons, sheets; never cards/lists. One glass element per stack (no glass on glass). Scroll edge effect ≈ a `mask-image: linear-gradient(...)` + blur strip under floating bars, only when content is under them.
 - Clear variant ≈ blur 2–4px, tint ~5%, plus a 35% black dimming layer over bright media.
 - Morph: animate `border-radius`, `width`, `height` from the trigger button into the menu/popover (FLIP or View Transitions API) instead of fading in from nowhere.
+
+
+## Seen in the videos (visual patterns)
+Rewatched frame by frame; these are the layouts Apple actually shows.
+- **Grouping:** related actions share one capsule (Reply + Reply All; reply/folder/trash). The primary action sits alone in its own circle on the opposite side (compose, +). Back sits in its own capsule. In UIKit a `.fixedSpace(0)` splits groups; in SwiftUI use `ToolbarSpacer`.
+- **Done / confirm** becomes a tinted (blue) glass circle with a checkmark. Icon-only buttons are circles, never rounded squares; Edit (pencil) and Done (check) are equal-size circles.
+- **Tab bar** floats as a capsule at the bottom; search is a separate circle to its right. It minimizes on scroll to a small capsule, and a mini player/accessory slides into the same row. On iPad the tab bar floats at top center and can morph into a sidebar.
+- **Sidebars** are floating glass panels inset from the edges. Hero images continue underneath them (`backgroundExtensionEffect` / `UIBackgroundExtensionView` / `NSBackgroundExtensionView`), so the sidebar reads as a layer, not a gray column.
+- **Press feedback:** glass lights up from the touch point and scales up slightly. Slider thumbs and toggle knobs turn into magnifying glass droplets while dragged.
+- **Clear variant** only over photos/video (media controls over a flower photo: larger primary circle, smaller prev/next). Symbols on clear glass are bold.
+- **Tinting** is for emphasis only: one tinted button (blue Done, pink action group). Apple's slide literally says "Use tinting for emphasis".
+- **Scroll edge:** headers fade/blur under the title instead of using an opaque bar. Custom bottom button areas get it too (`UIScrollEdgeElementContainerInteraction`, edge `.bottom`). For 2027, prefer `.automatic` over `.soft`/`.hard`.
+- **Selection** is drawn as a capsule inside a capsule (sidebar row, tab, segment): concentric shapes.
+- **Zoom transition:** a sheet grows out of the toolbar button that opened it.
+- **Avatar/profile** button in the toolbar sits without a glass background.
+- **Mac/iPad windows:** toolbar wraps around the traffic-light window controls; window corners are larger and concentric, so keep corner buttons inside the corner-adapted safe area.
+- Full per-video notes: `../watch-notes/visual-notes.md`.

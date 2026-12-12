@@ -7,7 +7,7 @@ description: Apply Apple's Human Interface Guidelines, Liquid Glass and haptics 
 
 Turn any app, screen, component or idea into something that feels designed by Apple. This skill doesn't just advise: when asked to "apply the Apple rules" or "make this Apple", **change the work directly**, then report what changed and why.
 
-Built from the full Apple Human Interface Guidelines (Getting Started, Foundations, Patterns), the Liquid Glass developer docs, and 29 WWDC sessions (WWDC19–WWDC26). Details live in `references/`; load only what the task needs.
+Built from the full Apple Human Interface Guidelines (Getting Started, Foundations, Patterns), the Liquid Glass developer docs, and 29 WWDC sessions (WWDC19–WWDC26), each watched frame by frame as well as read from its transcript. Details live in `references/`; load only what the task needs.
 
 If the `references/` folder isn't next to this file, fetch each file from `https://raw.githubusercontent.com/JaywH-studio/ui-assets/main/skills/apple-design/references/<file>`.
 
@@ -26,6 +26,9 @@ If the `references/` folder isn't next to this file, fetch each file from `https
 | `references/10-patterns-feedback-loading-onboarding-search.md` | Feedback, alerts, loading, onboarding, search. |
 | `references/11-charts.md` | Any chart, graph or data dashboard. |
 | `references/12-haptics.md` | Haptics, vibration, tactile feedback, Core Haptics, game rumble. **Deep file.** |
+| `watch-notes/visual-notes.md` | Per-video notes on what Apple shows on screen (layouts, before/after, diagrams). Read when you need a concrete example to copy. |
+
+Each reference ends with a **Seen in the videos** section: concrete layouts Apple demonstrates. Prefer those patterns when applying changes.
 
 ## Workflow: "apply the Apple rules" / "make this Apple"
 

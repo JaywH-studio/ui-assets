@@ -67,3 +67,9 @@ macOS document icons: background fill and/or center image (half the canvas, ~10%
 - Branding defers to content: no space wasted on logos; don't repeat the logo throughout.
 - **Launch screen is not for branding**; put branding in a welcome/onboarding screen.
 - No Apple trademarks in app name or images.
+
+
+## Seen in the videos (icons)
+- New icons are a few flat vector layers on a soft gradient; the system adds specular edges, frosted translucency and depth. Old hard-edged stacked art was simplified (Home, Mail).
+- One Icon Composer file makes default, dark, clear and tinted (light/dark) for iOS, iPadOS, macOS, plus the round watchOS version. Check the mono/tinted preview: the foreground must still read in gray.
+- Per-group glass settings in Icon Composer: specular, blur, translucency (e.g. 60%), shadow neutral or chromatic, opacity, blend mode, fill. Convert any text to outlines before export. Keep using the icon grid for alignment.

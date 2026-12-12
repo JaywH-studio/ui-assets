@@ -67,3 +67,10 @@ Two displays (outer: wider and shorter than other iPhones; inner: large, folds a
 - **Simple ≠ minimal.** Removing labels or context can make things harder. Sometimes the simpler experience adds a word, a hint or a step.
 - **Craft:** precise alignment, motion that respects physics, copy that sounds human, details that hold up on the 100th use.
 - **Delight isn't confetti.** It comes from things working beautifully and anticipating needs, not from decoration.
+
+
+## Seen in the videos (WWDC26 Principles)
+- Forgiveness: when quitting would lose work, the safe choice ("Keep Going") is the blue default and the destructive one is red.
+- One field, one action: a single capsule input with one send button.
+- Metaphor slider "Literal ↔ Abstract": aim for the middle.
+- Consistency: a row of icon buttons all the same circle, size and weight; an unlabeled hamburger is the ambiguous one to avoid.

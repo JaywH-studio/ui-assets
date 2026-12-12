@@ -67,3 +67,10 @@ Large Title 36, Title 1 34, Title 2 28, Title 3 19, Headline/Body 16, Caption 1 
 
 ### Web translation
 Apple licensing restricts SF Symbols to Apple-platform UIs and mockups; on the web use a similar outline icon set (e.g. Lucide, Phosphor, Heroicons) at a consistent stroke weight matched to text weight, `aria-label` on icon-only buttons, filled variant for selected tab.
+
+
+## Seen in the videos (SF Symbols 7)
+- Draw animations follow the stroke: an arrow's head and shaft draw as one continuous motion; signatures draw stroke by stroke ("Individually"); RTL symbols draw right to left.
+- Custom symbols need guide points: start/end for lines, extra points for curves, multiple start/end for parallel strokes, an attachment guide for arrowheads that ride a path, same start/end for circles. Set them at Ultralight, Regular and Black.
+- Variable Draw fills a symbol by value (thermometer level). Combine with Gradients rendering.
+- Game controller prompts use SF Symbols glyphs (A/B/X/Y, L1/R1, sticks) so they match the connected controller.

@@ -53,3 +53,13 @@ Sources: HIG Charting data, Charts; WWDC22 *Design app experiences with charts* 
 ## Web translation
 
 For React/JS projects use a charting library (Recharts, Chart.js, D3, Observable Plot) but apply the same rules: summary headline with takeaway, zero baseline for bars, ~4 gridlines, full-height hover/touch targets, keyboard-focusable data points with `aria-label="June 1, 36 pancakes"`, a visually hidden data table or `role="img"` + `aria-describedby` summary, shapes plus color, respects `prefers-color-scheme`/`prefers-contrast`.
+
+
+## Seen in the videos
+- Card pattern: small gray label ("Total Sales in Past 30 Days"), big bold value ("1,234 Pancakes"), then the chart, then rows of supporting facts (Daily Average, Weekday Average, Best Sales Day). Details go in rows, not on the chart.
+- Write the takeaway as a sentence above the chart when it matters ("Sales for the past 30 days totaled 1,234 pancakes.").
+- Axes: few gridlines on the trailing edge (0/20/40/60) and only first/last date labels. Thin bars with tight gaps for 30 values.
+- Scrubbing highlights one bar with a rounded outline; VoiceOver label reads like "June 1, 36 pancakes" (no abbreviations).
+- Two series: shape + color legend (circle vs square), and dim the unselected series.
+- Range data uses floating min–max capsules (Health heart rate). Tapping a summary row highlights matching data with MIN/MAX callouts.
+- A chart system reuses the same card for every metric, each with its own color (green, blue).

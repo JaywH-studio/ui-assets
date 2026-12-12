@@ -55,3 +55,10 @@ System components flip automatically. Fine-tune:
 - Complex icons: consider components separately (keep slashes consistent; flip badges that depict UI; rebalance).
 - Arabic/Hebrew next to ALL-CAPS Latin: bump RTL size ~2 pt.
 - iPhone Duo: vertical side controls stay on the same hardware side in RTL.
+
+
+## Seen in the videos
+- Design for five areas, shown as symbols: Vision, Hearing, Motor, Speech, Cognitive. Disability can be temporary or situational.
+- Close the "inclusion gap": support multiple senses (read or listen), offer customization (e.g. a Customize Layout button), adopt Accessibility APIs, and track inclusion debt like tech debt.
+- Assistive Access layout: big title, simple grid, one large full-width Back button.
+- On touch Macs (2027) targets must be larger than pointer-only targets.

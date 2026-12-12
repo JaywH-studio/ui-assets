@@ -183,3 +183,14 @@ export function haptic(kind = 'light') {
 - [ ] Quiet during camera, mic recording, gyro use.
 - [ ] Core Haptics: capability check, `prepare`/engine lifecycle, reset handler, auto-shutdown.
 - [ ] Tested on a real device; "100 times a day" test passed.
+
+
+## Seen in the videos (diagrams)
+- A sharp sound onset gets one transient at the exact same moment; the haptic decays much faster than the sound's tail.
+- A long textured sound maps to two or three transients at its loudest peaks, not a continuous buzz.
+- Priming: start a short haptic ramp a beat before the first hit so it's fully felt.
+- Contrast: a double tap (two close transients) vs a single tap distinguishes left/right or two states; rhythm carries meaning better than intensity.
+- Write a three-line spec per effect, one per sense, then audition candidates and pick the best pair. Apple's "Shield" example: Visual = 500 ms, springy and snappy; Haptic = transformation, significant new state; Audio = gain in energy, robust and protected. The winner was a rising continuous ramp plus one sound.
+- Texture haptics should match the visible surface (dots image ↔ texture AHAP).
+- Game controller rumble: one infinite continuous event in a looping player, modulated every frame with a dynamic intensity parameter; hits are separate fire-and-forget transients scaled by damage.
+- AHAP files preview in Finder Quick Look with intensity and sharpness tracks, so designers can review them without code.
